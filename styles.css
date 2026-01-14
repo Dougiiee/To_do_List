@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 ;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    padding: 1rem;
+}
+
+button{
+    background-color: blueviolet;
+    color: #ffffff;
+    padding: 0 10px;
+    border-radius: 10px;
+
+}
+
+
+.tasksContainer{
+    margin-top: 1rem;
+    margin-left: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+}
